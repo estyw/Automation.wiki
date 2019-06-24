@@ -1,5 +1,6 @@
-Open HeidiSQL,
-Under public choose testes,  then enter a query:
+* Open HeidiSQL,
+* Under public choose testes,  
+* Enter a query:
 
 SELECT email,type_id,COUNT(1)
 FROM tests
