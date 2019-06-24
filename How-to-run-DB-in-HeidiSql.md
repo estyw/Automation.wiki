@@ -1,0 +1,7 @@
+Open HeidiSQL,
+Under public choose testes,  then enter a query:
+
+SELECT email,type_id,COUNT(1)
+FROM tests
+JOIN users ON tests.user_id=users.id
+GROUP BY email,type_id
