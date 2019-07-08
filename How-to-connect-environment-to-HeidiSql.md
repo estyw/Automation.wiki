@@ -6,11 +6,11 @@ postgres://xjcottlmnffiwy:lY-Vbriyk1VNkOBsJXgWDt2dvy@ec2-46-137-73-65.eu-west-1.
 
 HeidiSQL side:
 * Open app, if new environment(PR/beta) click on new then rename to relevant PR/other
-* change Network type to postgre
-* paste the link above:
+* Change Network type to postgre
+* Paste the link above:
   Database: d4lhvei76encog
   Port: 5432
   Hostname: ec2-46-137-73-65.eu-west-1.compute.amazonaws.com
-  password: lY-Vbriyk1VNkOBsJXgWDt2dvy
+  Password: lY-Vbriyk1VNkOBsJXgWDt2dvy
   Username: xjcottlmnffiwy
 * Then click save
