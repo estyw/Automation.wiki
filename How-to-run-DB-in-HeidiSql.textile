@@ -7,6 +7,6 @@
  JOIN users ON tests.user_id=users.id
  GROUP BY email,type_id
 
-> SELECT * from tests
+ SELECT * from tests
 WHERE user_id = 1
 
