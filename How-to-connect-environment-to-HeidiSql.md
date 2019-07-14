@@ -12,5 +12,5 @@ HeidiSQL side:
  *   Port: 5432
  *   Hostname: ec2-46-137-73-65.eu-west-1.compute.amazonaws.com
  *   Password: lY-Vbriyk1VNkOBsJXgWDt2dvy
- *   Username: xjcottlmnffiwy
+ *   Users: xjcottlmnffiwy
 * Then click save
